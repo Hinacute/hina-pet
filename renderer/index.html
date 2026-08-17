@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; script-src 'self'" />
+  <title>空崎日奈 · 会话提醒</title>
+  <link rel="stylesheet" href="pet.css" />
+</head>
+<body>
+  <!-- 状态气泡 -->
+  <div class="bubble" id="bubble">
+    <div class="bubble-tail"></div>
+    <span id="bubbleText">…</span>
+  </div>
+
+  <!-- 日奈本体（拖动移动窗口） -->
+  <div class="pet" id="pet">
+    <img class="hina-img" id="hinaImg" src="../assets/skins/hina_default_portrait.webp" alt="空崎日奈" draggable="false" />
+  </div>
+
+  <!-- 设置按钮（右下角明显入口） -->
+  <div class="settings-btn" id="settingsBtn" title="打开设置">⚙</div>
+
+  <!-- 状态指示灯（点击也打开设置） -->
+  <div class="status-pill" id="statusPill">
+    <span class="dot" id="statusDot"></span>
+    <span id="statusText">等待会话…</span>
+  </div>
+
+  <!-- 完成庆祝粒子 -->
+  <div class="confetti" id="confetti"></div>
+
+  <audio id="voiceAudio" preload="auto"></audio>
+
+  <script src="pet.js"></script>
+</body>
+</html>

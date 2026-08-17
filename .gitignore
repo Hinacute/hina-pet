@@ -1,0 +1,24 @@
+# ä¾èµ–ä¸æ„å»ºäº§ç‰©
+node_modules/
+dist/
+*.log
+
+# è°ƒè¯•æ•°æ®
+tools/debug/
+
+# å¤–éƒ¨å·¥å…·/å‚è€ƒå®‰è£…åŒ…ï¼ˆä¸è¿›ä»“åº“ï¼‰
+petdex-setup.exe
+petdex-dsh-plugin-0.1.0.tgz
+7z-install.exe
+7z2601-extra.7z
+7zr.exe
+
+# ç³»ç»Ÿ
+Thumbs.db
+.DS_Store
+
+# ä¯ÀÀÆ÷×Ô¶¯»¯ÁÙÊ± profile£¨Playwright/CDP µ÷ÊÔ²ĞÁô£©
+.edge-profile/
+
+# 7-Zip ¹¤¾ß
+7zip-extra/

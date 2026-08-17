@@ -1,0 +1,256 @@
+/* pet.css — 空崎日奈桌宠样式与动画 */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  overflow: hidden;
+  user-select: none;
+  font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+  pointer-events: none;   /* 窗口空白区域鼠标穿透，不挡桌面点击 */
+}
+
+/* 缩放：用 CSS 变量只缩放日奈立绘，UI 控件（气泡/状态栏/设置按钮）保持固定位置 */
+:root { --pet-scale: 1; }
+
+/* ---------- 日奈本体（尺寸随 --pet-scale 缩放，紧凑布局） ---------- */
+.pet {
+  position: fixed;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(180px * var(--pet-scale));
+  height: calc(250px * var(--pet-scale));
+  z-index: 2;
+  cursor: grab;
+  -webkit-user-select: none;
+  user-select: none;
+  pointer-events: auto;   /* 日奈本体可交互 */
+}
+
+.hina-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.35));
+  animation: floatIdle 3.2s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+/* 待机浮动（呼吸感） */
+@keyframes floatIdle {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50%      { transform: translateY(-7px) rotate(1.2deg); }
+}
+
+/* 眨眼：用遮罩模拟（通过图片本身的明暗闪烁做简单眨动） */
+.pet.working .hina-img {
+  animation: floatIdle 2.4s ease-in-out infinite, blink 4.6s step-end infinite;
+}
+@keyframes blink {
+  0%, 92%, 100% { filter: drop-shadow(0 6px 14px rgba(0,0,0,0.35)) brightness(1); }
+  94%, 97%      { filter: drop-shadow(0 6px 14px rgba(0,0,0,0.35)) brightness(0.55) translateY(1px); }
+}
+
+/* 完成庆祝：跳跃 + 放大 */
+.pet.celebrate .hina-img {
+  animation: jump 0.6s ease-out infinite, spinIn 0.5s ease-out;
+}
+@keyframes jump {
+  0%, 100% { transform: translateY(0) scale(1); }
+  30%      { transform: translateY(-34px) scale(1.06) rotate(-3deg); }
+  55%      { transform: translateY(0) scale(0.98); }
+  75%      { transform: translateY(-16px) scale(1.03) rotate(2deg); }
+}
+@keyframes spinIn {
+  0%   { transform: scale(0.2) rotate(-14deg); opacity: 0.2; }
+  100% { transform: scale(1) rotate(0); opacity: 1; }
+}
+
+/* 工作中轻微兴奋浮动 */
+.pet.working { animation: wobble 1.8s ease-in-out infinite; }
+@keyframes wobble {
+  0%, 100% { transform: translateX(-50%) rotate(0deg); }
+  25%      { transform: translateX(calc(-50% - 3px)) rotate(-1.5deg); }
+  75%      { transform: translateX(calc(-50% + 3px)) rotate(1.5deg); }
+}
+
+/* ---------- 设置按钮（右下角，明显入口） ---------- */
+.settings-btn {
+  position: fixed;
+  right: 4px;
+  top: 64px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(230, 70, 76, 0.9);
+  color: #fff;
+  font-size: 15px;
+  line-height: 30px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
+  z-index: 9;
+  cursor: pointer;
+  -webkit-app-region: no-drag;   /* 可点击 */
+  pointer-events: auto;          /* body 是 none，按钮需显式恢复 */
+  transition: transform 0.15s, background 0.15s;
+  user-select: none;
+}
+.settings-btn:hover {
+  transform: scale(1.12) rotate(30deg);
+  background: #e6464c;
+}
+
+/* ---------- 状态气泡（紧贴日奈头顶） ---------- */
+.bubble {
+  position: fixed;
+  top: 2px;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 184px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #333;
+  border: 2px solid #f5c7cf;
+  border-radius: 12px;
+  padding: 6px 10px;
+  font-size: 12px;
+  line-height: 1.45;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+  z-index: 4;
+  opacity: 0;
+  transform: translateX(-50%) translateY(6px) scale(0.9);
+  transition: opacity 0.25s, transform 0.25s;
+  white-space: pre-wrap;
+  text-align: center;
+  pointer-events: none;  /* 气泡不挡鼠标 */
+}
+.bubble.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0) scale(1);
+}
+.bubble-tail {
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 9px solid transparent;
+  border-right: 9px solid transparent;
+  border-top: 11px solid #f5c7cf;
+}
+
+/* 完成时的气泡样式 */
+.bubble.celebrate {
+  border-color: #ffb84d;
+  background: #fff8e8;
+  animation: bubblePop 0.4s ease-out;
+}
+@keyframes bubblePop {
+  0% { transform: translateX(-50%) translateY(8px) scale(0.6); }
+  70% { transform: translateX(-50%) translateY(-3px) scale(1.06); }
+  100% { transform: translateX(-50%) translateY(0) scale(1); }
+}
+
+/* ---------- 状态指示灯（紧贴日奈脚下） ---------- */
+.status-pill {
+  position: fixed;
+  bottom: 2px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(20, 20, 20, 0.55);
+  color: #fff;
+  font-size: 10px;
+  padding: 3px 10px;
+  border-radius: 16px;
+  z-index: 5;
+  backdrop-filter: blur(4px);
+  -webkit-app-region: no-drag;
+  cursor: pointer;
+  pointer-events: auto;          /* body 是 none，状态栏需显式恢复 */
+  white-space: nowrap;
+}
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #9e9e9e;
+  transition: background 0.3s;
+}
+.dot.working { background: #ffb400; box-shadow: 0 0 8px #ffb400; animation: pulse 1.2s infinite; }
+.dot.done    { background: #4cd964; box-shadow: 0 0 8px #4cd964; }
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.4; }
+}
+
+/* ---------- 庆祝粒子 ---------- */
+.confetti {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 6;
+}
+.confetti span {
+  position: absolute;
+  top: -12px;
+  width: 9px;
+  height: 14px;
+  opacity: 0;
+  animation: confettiFall 2.6s ease-in forwards;
+}
+@keyframes confettiFall {
+  0%   { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(460px) rotate(720deg); opacity: 0; }
+}
+
+/* 隐藏气泡的空态 */
+.bubble:empty, .bubble.hidden { display: none; }
+
+/* ---------- 互动动作动画（参考 agent-critter 单击互动） ---------- */
+.pet.interact-waving .hina-img {
+  animation: interactWave 0.8s ease-in-out;
+}
+@keyframes interactWave {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-8deg); }
+  50% { transform: rotate(6deg); }
+  75% { transform: rotate(-4deg); }
+}
+.pet.interact-jumping .hina-img {
+  animation: interactJump 0.9s ease-out;
+}
+@keyframes interactJump {
+  0%, 100% { transform: translateY(0); }
+  30% { transform: translateY(-26px) scale(1.05); }
+  60% { transform: translateY(0) scale(0.98); }
+  80% { transform: translateY(-10px); }
+}
+.pet.interact-waiting .hina-img {
+  animation: interactWait 1.6s ease-in-out;
+}
+@keyframes interactWait {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-5deg) translateX(-4px); }
+  50% { transform: rotate(0deg); }
+  75% { transform: rotate(5deg) translateX(4px); }
+}
+.pet.interact-review .hina-img {
+  animation: interactReview 1.2s ease-in-out;
+}
+@keyframes interactReview {
+  0%, 100% { transform: scale(1); }
+  40% { transform: scale(1.08) translateY(-4px); }
+  70% { transform: scale(1.04); }
+}
+.pet.interact-sleep .hina-img {
+  animation: interactSleep 1.5s ease-in-out infinite;
+}
+@keyframes interactSleep {
+  0%, 100% { transform: rotate(0deg) translateY(0); }
+  50% { transform: rotate(-3deg) translateY(3px); }
+}

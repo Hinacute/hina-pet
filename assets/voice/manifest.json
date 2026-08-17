@@ -1,0 +1,594 @@
+[
+  {
+    "group": "通常",
+    "name": "标题",
+    "caption": "碧蓝档案。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/480119.ogg",
+    "lang": "jp",
+    "file": "jp\\通常_标题.ogg"
+  },
+  {
+    "group": "大厅及咖啡馆",
+    "name": "大厅1",
+    "caption": "不用对我区别对待。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/352563.ogg",
+    "lang": "jp",
+    "file": "jp\\大厅及咖啡馆_大厅1.ogg"
+  },
+  {
+    "group": "大厅及咖啡馆",
+    "name": "大厅3",
+    "caption": "那个...请不要这样摸我头可以吗？",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/961007.ogg",
+    "lang": "jp",
+    "file": "jp\\大厅及咖啡馆_大厅3.ogg"
+  },
+  {
+    "group": "大厅及咖啡馆",
+    "name": "登陆1",
+    "caption": "啊，我一直等着你，老师。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/42396.ogg",
+    "lang": "jp",
+    "file": "jp\\大厅及咖啡馆_登陆1.ogg"
+  },
+  {
+    "group": "通常",
+    "name": "卡池抽取",
+    "caption": "风纪委员长日奈。你应该听过我的名字...请多关照。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/914308.ogg",
+    "lang": "jp",
+    "file": "jp\\通常_卡池抽取.ogg"
+  },
+  {
+    "group": "大厅及咖啡馆",
+    "name": "大厅5",
+    "caption": "被看到了也没关系？！你在说什么啊？！",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/642339.ogg",
+    "lang": "jp",
+    "file": "jp\\大厅及咖啡馆_大厅5.ogg"
+  },
+  {
+    "group": "大厅及咖啡馆",
+    "name": "大厅6",
+    "caption": "请不要敷衍了事！认真完成工作！",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/966377.ogg",
+    "lang": "jp",
+    "file": "jp\\大厅及咖啡馆_大厅6.ogg"
+  },
+  {
+    "group": "大厅及咖啡馆",
+    "name": "大厅2",
+    "caption": "在这里只是身为一个成员而已。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/915560.ogg",
+    "lang": "jp",
+    "file": "jp\\大厅及咖啡馆_大厅2.ogg"
+  },
+  {
+    "group": "大厅及咖啡馆",
+    "name": "大厅7",
+    "caption": "我会全力帮助老师，完成心中所愿，需要的时候请和我说。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/69.ogg",
+    "lang": "jp",
+    "file": "jp\\大厅及咖啡馆_大厅7.ogg"
+  },
+  {
+    "group": "大厅及咖啡馆",
+    "name": "大厅10",
+    "caption": "什么？我、我到底在想什么？没、没想什么…",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/560631.ogg",
+    "lang": "jp",
+    "file": "jp\\大厅及咖啡馆_大厅10.ogg"
+  },
+  {
+    "group": "大厅及咖啡馆",
+    "name": "大厅8",
+    "caption": "想对你撒娇，想一起玩闹，也想发发牢骚…",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/224284.ogg",
+    "lang": "jp",
+    "file": "jp\\大厅及咖啡馆_大厅8.ogg"
+  },
+  {
+    "group": "大厅及咖啡馆",
+    "name": "大厅4",
+    "caption": "毕竟是风纪委员会长，万一被人看到…",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/328647.ogg",
+    "lang": "jp",
+    "file": "jp\\大厅及咖啡馆_大厅4.ogg"
+  },
+  {
+    "group": "大厅及咖啡馆",
+    "name": "大厅9",
+    "caption": "（但是……如果是我来做这些事情的话，也只会让人扫兴）",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/935986.ogg",
+    "lang": "jp",
+    "file": "jp\\大厅及咖啡馆_大厅9.ogg"
+  },
+  {
+    "group": "大厅及咖啡馆",
+    "name": "回忆大厅3",
+    "caption": "其实...有点喜欢老师这样的表情呢。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/40182.mp3",
+    "lang": "jp",
+    "file": "jp\\大厅及咖啡馆_回忆大厅3.mp3"
+  },
+  {
+    "group": "大厅及咖啡馆",
+    "name": "咖啡馆1",
+    "caption": "可爱的东西...",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/727284.ogg",
+    "lang": "jp",
+    "file": "jp\\大厅及咖啡馆_咖啡馆1.ogg"
+  },
+  {
+    "group": "大厅及咖啡馆",
+    "name": "回忆大厅2",
+    "caption": "真不可思议。和老师呆在一起的话就会有种莫名的安心感。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/889445.mp3",
+    "lang": "jp",
+    "file": "jp\\大厅及咖啡馆_回忆大厅2.mp3"
+  },
+  {
+    "group": "大厅及咖啡馆",
+    "name": "回忆大厅1",
+    "caption": "一直这样看着我，我也是会害羞的。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/752435.mp3",
+    "lang": "jp",
+    "file": "jp\\大厅及咖啡馆_回忆大厅1.mp3"
+  },
+  {
+    "group": "大厅及咖啡馆",
+    "name": "回忆大厅4",
+    "caption": "啊...什么也不想思考。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/661346.mp3",
+    "lang": "jp",
+    "file": "jp\\大厅及咖啡馆_回忆大厅4.mp3"
+  },
+  {
+    "group": "大厅及咖啡馆",
+    "name": "咖啡馆2",
+    "caption": "虽然很想午睡...",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/3453.ogg",
+    "lang": "jp",
+    "file": "jp\\大厅及咖啡馆_咖啡馆2.ogg"
+  },
+  {
+    "group": "大厅及咖啡馆",
+    "name": "咖啡馆4",
+    "caption": "放松一下也没关系的对吧？",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/854837.ogg",
+    "lang": "jp",
+    "file": "jp\\大厅及咖啡馆_咖啡馆4.ogg"
+  },
+  {
+    "group": "大厅及咖啡馆",
+    "name": "咖啡馆3",
+    "caption": "没什么大问题呢。真是幸运",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/928611.ogg",
+    "lang": "jp",
+    "file": "jp\\大厅及咖啡馆_咖啡馆3.ogg"
+  },
+  {
+    "group": "好感度",
+    "name": "好感度2",
+    "caption": "谢谢你老师，一直陪伴在我身边。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/765738.ogg",
+    "lang": "jp",
+    "file": "jp\\好感度_好感度2.ogg"
+  },
+  {
+    "group": "大厅及咖啡馆",
+    "name": "咖啡馆5",
+    "caption": "稍微有点害羞啊...",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/1563.ogg",
+    "lang": "jp",
+    "file": "jp\\大厅及咖啡馆_咖啡馆5.ogg"
+  },
+  {
+    "group": "好感度",
+    "name": "好感度3",
+    "caption": "这种时候要怎么做才比较好，我不太清楚。抱歉",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/975653.ogg",
+    "lang": "jp",
+    "file": "jp\\好感度_好感度3.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "编入队伍2",
+    "caption": "准备完成。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/767784.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_编入队伍2.ogg"
+  },
+  {
+    "group": "好感度",
+    "name": "好感度4",
+    "caption": "这个温度，传达了老师的温暖吗...。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/995758.ogg",
+    "lang": "jp",
+    "file": "jp\\好感度_好感度4.ogg"
+  },
+  {
+    "group": "好感度",
+    "name": "好感度1",
+    "caption": "这样的我也可以吗...",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/366813.ogg",
+    "lang": "jp",
+    "file": "jp\\好感度_好感度1.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "编入队伍1",
+    "caption": "啊，没办法呢。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/183537.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_编入队伍1.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "普通技能",
+    "caption": "走吧。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/745234.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_普通技能.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "任命队长2",
+    "caption": "听从老师的指示。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/591961.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_任命队长2.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "任命队长1",
+    "caption": "虽然麻烦，但不得不做。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/109812.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_任命队长1.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "拎起",
+    "caption": "好了吧。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/540531.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_拎起.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "EX动画2",
+    "caption": "轮到我出场。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/363698.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_EX动画2.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "EX技能1",
+    "caption": "真想看你能坚持多久。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/91837.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_EX技能1.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "EX动画1",
+    "caption": "使用武力。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/760681.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_EX动画1.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "EX技能3",
+    "caption": "别想逃。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/786798.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_EX技能3.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "EX技能2",
+    "caption": "无路可逃。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/29442.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_EX技能2.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "EX动画3",
+    "caption": "目标确认。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/645355.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_EX动画3.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "战斗开始1",
+    "caption": "插入战斗。全力快速入侵。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/280418.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_战斗开始1.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "获得BUFF",
+    "caption": "支援确认。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/584360.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_获得BUFF.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "被CC1",
+    "caption": "真是的…",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/783522.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_被CC1.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "释放BUFF",
+    "caption": "请做好觉悟。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/603121.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_释放BUFF.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "被CC2",
+    "caption": "情况不是很好呢...",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/375976.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_被CC2.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "战斗开始2",
+    "caption": "那么出发吧",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/422552.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_战斗开始2.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "回避",
+    "caption": "没用的。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/573771.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_回避.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "被CC3",
+    "caption": "",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/198823.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_被CC3.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "队伍移动1",
+    "caption": "啊，真麻烦...",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/751105.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_队伍移动1.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "队伍移动2",
+    "caption": "真是怎么做都做不完。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/65253.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_队伍移动2.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "回复",
+    "caption": "好，血量回复了。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/508786.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_回复.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "战斗喊叫",
+    "caption": "",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/598414.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_战斗喊叫.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "战斗喊叫",
+    "caption": "",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/228213.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_战斗喊叫.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "中途退出",
+    "caption": "真是的。到底哪里出错了...",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/299699.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_中途退出.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "战斗喊叫",
+    "caption": "",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/569186.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_战斗喊叫.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "角色移动",
+    "caption": "开始移动",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/35411.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_角色移动.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "特殊载具",
+    "caption": "这样一来战况就一边倒了。快点放弃吧。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/192763.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_特殊载具.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "战斗胜利1",
+    "caption": "嗯，这是理所应当的结果。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/5/3/309227.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_战斗胜利1.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "特殊载具",
+    "caption": "风纪委员会的六号坦克。现在就是看看它威力的时候。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/622611.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_特殊载具.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "战斗胜利2",
+    "caption": "赢咯。接下来干什么好呢？",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/5/3/700269.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_战斗胜利2.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "关卡完成1",
+    "caption": "这种程度的任务算不上什么。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/5/3/372042.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_关卡完成1.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "关卡完成2",
+    "caption": "虽然是简单的工作，还是辛苦了，老师。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/5/3/675225.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_关卡完成2.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "战斗失败2",
+    "caption": "犯了我不该犯的错误...抱歉，老师。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/285753.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_战斗失败2.ogg"
+  },
+  {
+    "group": "战斗",
+    "name": "战斗失败1",
+    "caption": "是我大意了...吗?",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/143512.ogg",
+    "lang": "jp",
+    "file": "jp\\战斗_战斗失败1.ogg"
+  },
+  {
+    "group": "成长",
+    "name": "升级2",
+    "caption": "还能继续成长啊...",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/628498.ogg",
+    "lang": "jp",
+    "file": "jp\\成长_升级2.ogg"
+  },
+  {
+    "group": "成长",
+    "name": "升级4",
+    "caption": "谢谢你这么在意我。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/447148.ogg",
+    "lang": "jp",
+    "file": "jp\\成长_升级4.ogg"
+  },
+  {
+    "group": "成长",
+    "name": "升级3",
+    "caption": "这份力量我想为了老师使用。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/58198.ogg",
+    "lang": "jp",
+    "file": "jp\\成长_升级3.ogg"
+  },
+  {
+    "group": "成长",
+    "name": "升级1",
+    "caption": "变得更强了。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/296084.ogg",
+    "lang": "jp",
+    "file": "jp\\成长_升级1.ogg"
+  },
+  {
+    "group": "成长",
+    "name": "获得专武",
+    "caption": "任何故事都会完结。而我会一直看到最后。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/781848.ogg",
+    "lang": "jp",
+    "file": "jp\\成长_获得专武.ogg"
+  },
+  {
+    "group": "事件",
+    "name": "万圣节",
+    "caption": "其实我不太了解万圣节，我也没去过庆典。但是节日热闹的氛围，确实传达到了我这里。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/494874.ogg",
+    "lang": "jp",
+    "file": "jp\\事件_万圣节.ogg"
+  },
+  {
+    "group": "事件",
+    "name": "学生生日",
+    "caption": "嗯？你说要一起出门？",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/876111.ogg",
+    "lang": "jp",
+    "file": "jp\\事件_学生生日.ogg"
+  },
+  {
+    "group": "事件",
+    "name": "新年",
+    "caption": "新年到了。今年也请多多关照。我也会再努力一点的。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/242315.ogg",
+    "lang": "jp",
+    "file": "jp\\事件_新年.ogg"
+  },
+  {
+    "group": "事件",
+    "name": "老师生日",
+    "caption": "老师…今天是你的生日呢，我可以为你庆祝吗？想让再稍微…可爱一点的家伙给你庆祝吗…。我、我说的不对吗？",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/718986.ogg",
+    "lang": "jp",
+    "file": "jp\\事件_老师生日.ogg"
+  },
+  {
+    "group": "事件",
+    "name": "春节",
+    "caption": "不用担心，有你在，新的一年我也会再努力看看的",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/5/17/380681.ogg",
+    "lang": "cn",
+    "file": "cn\\事件_春节.ogg"
+  },
+  {
+    "group": "事件",
+    "name": "中秋",
+    "caption": "不过，老师能特地来看我，我很开心。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/5/17/259754.ogg",
+    "lang": "cn",
+    "file": "cn\\事件_中秋.ogg"
+  },
+  {
+    "group": "事件",
+    "name": "圣诞节",
+    "caption": "圣诞节...这种日子要和我待在一起吗？...不过我很高兴。",
+    "url": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_0/h_0/829/157597/2025/4/30/811642.ogg",
+    "lang": "jp",
+    "file": "jp\\事件_圣诞节.ogg"
+  }
+]
