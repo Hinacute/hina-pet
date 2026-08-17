@@ -1,9 +1,24 @@
-# 进度存档（2026-08-17 深夜 · 打包完成，待发布 GitHub）
+# 进度存档（2026-08-17 深夜 · 全部完成，已发布 GitHub）
 
 ## 当前状态一句话
-日奈桌宠**全部完成**：功能 + 拖拽修复 + **NSIS 安装版打包成功**（含桌面/开始菜单快捷方式），
-**浏览器控制插件已全局配置**（browser-control skill + browser.mjs 工具，DSH 已收录），
-**待发布 GitHub**（等用户 PAT token）。
+日奈桌宠**全部完成并已发布**：功能 + 拖拽修复 + NSIS 安装版打包 + **GitHub 公开仓库
+Hinacute/hina-pet（Release v0.1.0 附安装包）** + 浏览器控制插件全局配置。
+
+## 发布结果
+- 仓库：https://github.com/Hinacute/hina-pet （公开，默认分支 master）
+- Release：https://github.com/Hinacute/hina-pet/releases/tag/v0.1.0
+- 安装包：Hina-Pet.Setup.0.1.0.exe（102.4MB，sha256 4c9b47ee...bc62）
+
+## 发布过程中的坑（已解决，脚本已修复可复用）
+1. **Steam++(Watt Toolkit) 劫持 hosts**：github 域名→127.0.0.1，其 443 对 .NET/curl 请求 503
+   → 用 `curl --resolve api.github.com:443:<IP>` 直连（IP 用 `Resolve-DnsName -Server 8.8.8.8` 拿，梯子 TUN fake-ip 198.18.x.x 可路由）
+2. **GitHub API 偶发 503**（/user 端点）：`/rate_limit` 200 证明 token 有效；取用户名改从
+   `/user/repos` 列表推断
+3. **PowerShell 5.1 传 JSON 给 curl 引号被吞**（"Problems parsing JSON"）→ body 写临时文件 `-d @file`
+4. **中文参数传 curl 编码损坏** → description 用英文或文件传
+
+## 上一轮完成
+- NSIS 打包（settings→userData、依赖瘦身、图标）、浏览器控制插件全局配置、发布脚本
 
 ## 上一轮（2026-08-17 上午）：拖拽问题已解决
 用户反馈："一开始拖动很丝滑，然后中途会卡顿；对话框还是会往上跑"

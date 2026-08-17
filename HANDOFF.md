@@ -1,15 +1,17 @@
-# 空崎日奈 · DSH 会话提醒桌宠 —— 全量交接文档（v4）
+# 空崎日奈 · DSH 会话提醒桌宠 —— 全量交接文档（v5）
 
-> 生成：2026-08-17 深夜（打包完成，浏览器插件已全局配置，**待发布 GitHub**）
+> 生成：2026-08-17 深夜（**全部完成，已发布 GitHub**）
 > 新会话直接说"继续做日奈桌宠，读 D:\技能获取\hina-pet\HANDOFF.md"
 
-## 〇、当前待办（最重要）
+## 〇、发布结果（已完成）
 
-**GitHub 发布**（等用户提供 PAT token）：
-1. 用户在 GitHub 创建 PAT（Settings → Developer settings → Personal access tokens → Tokens (classic)，勾 repo 权限）
-2. 运行：`$env:GH_TOKEN="<token>"; .\D:\技能获取\hina-pet\publish-github.ps1`
-3. 脚本自动：建公开仓库 hina-pet → 推送代码 → 发 Release v0.1.0 → 上传 `dist/Hina-Pet Setup 0.1.0.exe`
-4. 注意：publish-github.ps1 需保持 **UTF-8 BOM** 编码（PowerShell 5.1 无 BOM 会按 GBK 读导致语法错误）
+- **仓库**：https://github.com/Hinacute/hina-pet（公开，默认分支 master，5 commits）
+- **Release v0.1.0**：https://github.com/Hinacute/hina-pet/releases/tag/v0.1.0
+- **安装包**：`Hina-Pet.Setup.0.1.0.exe`（102.4MB，下载直链
+  https://github.com/Hinacute/hina-pet/releases/download/v0.1.0/Hina-Pet.Setup.0.1.0.exe）
+- 本地 git remote 已指向 https://github.com/Hinacute/hina-pet.git（无明文 token）
+- 重新发布：`$env:GH_TOKEN="<新PAT>"; .\publish-github.ps1`（脚本已修好：curl --resolve 绕过
+  Steam++ hosts 劫持、body 用 -d @file 规避 PS5.1 引号坑、用户名从 /user/repos 推断）
 
 ## 一、项目定位
 
