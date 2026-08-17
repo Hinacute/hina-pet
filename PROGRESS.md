@@ -1,35 +1,39 @@
-# 进度存档（2026-08-17 上午 · 拖拽问题已解决）
+# 进度存档（2026-08-17 深夜 · 打包完成，待发布 GitHub）
 
 ## 当前状态一句话
-自研 Electron 日奈桌宠**全部功能完成**：判定/素材/设置/紧凑布局 OK，**两个拖拽问题已修复并通过真鼠标实测**，
-测试 14（monitor）+ 3（settings）项全过。
+日奈桌宠**全部完成**：功能 + 拖拽修复 + **NSIS 安装版打包成功**（含桌面/开始菜单快捷方式），
+**浏览器控制插件已全局配置**（browser-control skill + browser.mjs 工具，DSH 已收录），
+**待发布 GitHub**（等用户 PAT token）。
 
-## 本轮解决的拖拽问题（根因 + 修复）
+## 上一轮（2026-08-17 上午）：拖拽问题已解决
 用户反馈："一开始拖动很丝滑，然后中途会卡顿；对话框还是会往上跑"
+- **根因**（实测确认，非 DPI）：watcher 每 2 秒在主进程同步全量 fzstd 解压
+  （0.66MB 文件 950~1120ms）→ 主进程冻结 → 16ms 拖拽轮询停摆（卡顿）→ 恢复后跳位（往上跑）
+- **修复**：① monitor.js 尾部帧解压（1100ms → 4~6ms，约 200 倍）② 拖拽期间暂停 watcher
+- **验证**：CDP+SetCursorPos 真鼠标，60 步/180 步拖拽误差 ~1.5px、终点偏差 (0,0)px、无主进程阻塞
+- 测试 14（monitor）+ 4（settings）项全过
 
-### 根因（实测确认，非 DPI！）
-- **watcher 每 2 秒在主进程同步做全量 zstd 解压**（fzstd 纯 JS，0.66MB 文件要 **950~1120ms**）
-- 期间主进程事件循环冻结 → 16ms 拖拽轮询 `setInterval` 停摆 → 窗口停住（"卡顿一下"）
-- 恢复后按当前光标位置一次补跳（"往上跑"/跳位）
-- 用 CDP+SetCursorPos 实测到采样间隙 689ms 的主进程阻塞，与症状完全吻合
+## 本轮（深夜）：打包 + 浏览器插件 + GitHub 准备
+1. **打包为安装版**：electron-builder 26.15.3 → `dist/Hina-Pet Setup 0.1.0.exe`（102.4 MB）
+   - settings 持久化改 `%APPDATA%/Hina-Pet/settings.json`（setPath + 旧设置迁移）
+   - 运行时依赖瘦身为仅 fzstd（playwright-core/sharp 移 devDependencies）
+   - 构建图标 `build/icon.png`（512×512，来自 hina_default_icon.webp）
+   - 验证闭环：静默安装 → 桌面+开始菜单快捷方式 ✓ → 启动 ✓ → 卸载清理 ✓
+2. **GitHub 发布准备**：git 仓库已建（2 commits）、.gitignore、README 更新、
+   `publish-github.ps1`（创建公开仓库 + push + Release v0.1.0 + 上传安装包，token 走环境变量）
+3. **浏览器控制插件（全局）**：
+   - 工具：`%USERPROFILE%\.dsh\browser-tools\browser.mjs`（playwright-core + 系统 Edge，
+     open/shot/text/eval/search/close 全部实测可用）
+   - skill：`%USERPROFILE%\.dsh\skills\browser-control\SKILL.md`（已被 DSH 全局收录）
+   - 以后任何会话"上网/开网页/截图/搜索"直接调 browser.mjs
 
-### 修复（两处，互不依赖）
-1. **monitor.js 尾部帧解压**：DSH 的 session.jsonl.zstd 是逐条追加 zstd 帧，
-   只解压尾部 ~64KB 窗口内最后几个帧（有半帧容错），**1100ms → 4~6ms（约 200 倍）**
-2. **main.js 拖拽期间暂停 watcher**（startDragPolling→pause / stopDragPolling→resume，
-   用户手动暂停监视时不误恢复），双保险
+## 待办
+1. **GitHub 发布**：用户提供 PAT → 跑 `$env:GH_TOKEN="..."; .\publish-github.ps1`
+2. 低优先级：语音重名覆盖、monitor.js 简化、Petdex 对照
 
-### 实测验证（tools/drag-diag.mjs，CDP 连 9223 + PowerShell 真鼠标）
-- 60 步拖拽：窗口跟随误差平均 1.49px / 最大 4px，终点位置偏差 (0,0)px，无停滞段
-- 180 步向上长拖拽（watcher 运行 + DSH 文件实时增长）：gain 1.006，误差平均 1.10px，
-  终点偏差 (0,0)px，无主进程阻塞（采样间隙最大 25ms，原来 689ms）
-- 按下瞬间无跳位；按住不动窗口不动；坐标系 1:1 一致（gain≈1.0，DPI 不是问题）
-- 补充：实际 DPI = 1.5（150%），非 HANDOFF 旧记的 115%
-
-## 遗留（低优先级，非阻塞）
-1. 语音重名覆盖：`战斗_战斗喊叫`×3、`战斗_特殊载具`×2 命名冲突只存 1 个（需重抓 gamekee）
-2. monitor.js classify 的历史遗留分支（no-new-data-continue 等）可简化
-3. Petdex 桌面应用对照（备用）
+## 环境备注
+- npm 直连 registry.npmjs.org 装 electron-builder 会卡死 → **用 `--registry=https://registry.npmmirror.com`**
+- electron-builder 二进制下载：`ELECTRON_BUILDER_BINARIES_MIRROR` / `ELECTRON_MIRROR` 指向 npmmirror
 
 ## 完整上下文
 **新会话读 `D:\技能获取\hina-pet\HANDOFF.md` 即可无缝继续。**
